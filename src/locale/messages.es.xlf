@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" target-language="es" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="pageTitle" datatype="html">
+        <source>Internationalization Example</source>
+        <target>Ejemplo de Internacionalización</target>
+      </trans-unit>
+      <trans-unit id="simpleTextHeader" datatype="html">
+        <source>Simple Text Translation</source>
+        <target>Traducción de Texto Simple</target>
+      </trans-unit>
+      <trans-unit id="welcomeMessage" datatype="html">
+        <source>Welcome to our application!</source>
+        <target>¡Bienvenido a nuestra aplicación!</target>
+      </trans-unit>
+      <trans-unit id="descriptionText" datatype="html">
+        <source>This is a simple example demonstrating Angular i18n capabilities with SSR support.</source>
+        <target>Este es un ejemplo simple que demuestra las capacidades de i18n de Angular con soporte SSR.</target>
+      </trans-unit>
+      <trans-unit id="formattingHeader" datatype="html">
+        <source>Date and Number Formatting</source>
+        <target>Formato de Fecha y Números</target>
+      </trans-unit>
+      <trans-unit id="dateLabel" datatype="html">
+        <source>Current Date:</source>
+        <target>Fecha Actual:</target>
+      </trans-unit>
+      <trans-unit id="timeLabel" datatype="html">
+        <source>Current Time:</source>
+        <target>Hora Actual:</target>
+      </trans-unit>
+      <trans-unit id="priceLabel" datatype="html">
+        <source>Price:</source>
+        <target>Precio:</target>
+      </trans-unit>
+      <trans-unit id="percentLabel" datatype="html">
+        <source>Percentage:</source>
+        <target>Porcentaje:</target>
+      </trans-unit>
+      <trans-unit id="pluralHeader" datatype="html">
+        <source>Plural Translation</source>
+        <target>Traducción de Plurales</target>
+      </trans-unit>
+      <trans-unit id="itemsCount" datatype="html">
+        <source> <x id="ICU" equiv-text="{count, plural,
+              =0 {No items}
+              =1 {One item}
+              other {{{ count }} items}
+            }" xid="1118798863327598053"/> </source>
+        <target> <x id="ICU" equiv-text="{count, plural,
+              =0 {Sin artículos}
+              =1 {Un artículo}
+              other {{{ count }} artículos}
+            }" xid="1118798863327598053"/> </target>
+      </trans-unit>
+      <trans-unit id="6358580996267558411" datatype="html">
+        <source>{VAR_PLURAL, plural, =0 {No items} =1 {One item} other {<x id="INTERPOLATION"/> items}}</source>
+        <target>{VAR_PLURAL, plural, =0 {Sin artículos} =1 {Un artículo} other {<x id="INTERPOLATION"/> artículos}}</target>
+      </trans-unit>
+      <trans-unit id="variablesHeader" datatype="html">
+        <source>Text with Variables</source>
+        <target>Texto con Variables</target>
+      </trans-unit>
+      <trans-unit id="greetingWithName" datatype="html">
+        <source>Hello, <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ currentLocale }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> user!</source>
+        <target>¡Hola, usuario de <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ currentLocale }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>!</target>
+      </trans-unit>
+      <trans-unit id="messageWithCount" datatype="html">
+        <source>You have <x id="INTERPOLATION" equiv-text="{{ count }}"/> unread messages.</source>
+        <target>Tienes <x id="INTERPOLATION" equiv-text="{{ count }}"/> mensajes sin leer.</target>
+      </trans-unit>
+      <trans-unit id="attributesHeader" datatype="html">
+        <source>Attributes Translation</source>
+        <target>Traducción de Atributos</target>
+      </trans-unit>
+      <trans-unit id="submitButtonTitle" datatype="html">
+        <source>Click to submit the form</source>
+        <target>Haz clic para enviar el formulario</target>
+      </trans-unit>
+      <trans-unit id="submitButton" datatype="html">
+        <source>Submit</source>
+        <target>Enviar</target>
+      </trans-unit>
+      <trans-unit id="searchPlaceholder" datatype="html">
+        <source>Search...</source>
+        <target>Buscar...</target>
+      </trans-unit>
+      <trans-unit id="selectHeader" datatype="html">
+        <source>Select/ICU Messages</source>
+        <target>Mensajes Select/ICU</target>
+      </trans-unit>
+      <trans-unit id="genderMessage" datatype="html">
+        <source> <x id="ICU" equiv-text="{currentLocale, select,
+              en {English locale selected}
+              es {Spanish locale selected}
+              fr {French locale selected}
+              other {Unknown locale}
+            }" xid="830449682838703276"/> </source>
+        <target> <x id="ICU" equiv-text="{currentLocale, select,
+              en {Idioma inglés seleccionado}
+              es {Idioma español seleccionado}
+              fr {Idioma francés seleccionado}
+              other {Idioma desconocido}
+            }" xid="830449682838703276"/> </target>
+      </trans-unit>
+      <trans-unit id="830449682838703276" datatype="html">
+        <source>{VAR_SELECT, select, en {English locale selected} es {Spanish locale selected} fr {French locale selected} other {Unknown locale}}</source>
+        <target>{VAR_SELECT, select, en {Idioma inglés seleccionado} es {Idioma español seleccionado} fr {Idioma francés seleccionado} other {Idioma desconocido}}</target>
+      </trans-unit>
+      <trans-unit id="instructionsHeader" datatype="html">
+        <source>How to Use i18n in This Project:</source>
+        <target>Cómo Usar i18n en Este Proyecto:</target>
+      </trans-unit>
+      <trans-unit id="instruction1" datatype="html">
+        <source>Extract translations: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run extract-i18n<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <target>Extraer traducciones: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run extract-i18n<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></target>
+      </trans-unit>
+      <trans-unit id="instruction2" datatype="html">
+        <source>Translate the generated XLIFF files in <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>src/locale/<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <target>Traducir los archivos XLIFF generados en <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>src/locale/<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></target>
+      </trans-unit>
+      <trans-unit id="instruction3" datatype="html">
+        <source>Build for specific locale: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run build -- --localize<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <target>Construir para un idioma específico: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run build -- --localize<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></target>
+      </trans-unit>
+      <trans-unit id="instruction4" datatype="html">
+        <source>Serve with SSR: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:en<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/> or <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:es<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <target>Servir con SSR: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:en<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/> o <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:es<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></target>
+      </trans-unit>
+      <trans-unit id="localeSwitcherTitle" datatype="html">
+        <source>Change language</source>
+        <target>Cambiar idioma</target>
+      </trans-unit>
+      <trans-unit id="currentLanguage" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ getCurrentLocaleName() }}"/></source>
+        <target><x id="INTERPOLATION" equiv-text="{{ getCurrentLocaleName() }}"/></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

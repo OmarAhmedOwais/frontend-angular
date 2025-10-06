@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="pageTitle" datatype="html">
+        <source>Internationalization Example</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="simpleTextHeader" datatype="html">
+        <source>Simple Text Translation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">15,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="welcomeMessage" datatype="html">
+        <source>Welcome to our application!</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="descriptionText" datatype="html">
+        <source>This is a simple example demonstrating Angular i18n capabilities with SSR support.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">19,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="formattingHeader" datatype="html">
+        <source>Date and Number Formatting</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">30,32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="dateLabel" datatype="html">
+        <source>Current Date:</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="timeLabel" datatype="html">
+        <source>Current Time:</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="priceLabel" datatype="html">
+        <source>Price:</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">42,43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="percentLabel" datatype="html">
+        <source>Percentage:</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="pluralHeader" datatype="html">
+        <source>Plural Translation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">59,61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="itemsCount" datatype="html">
+        <source> <x id="ICU" equiv-text="{count, plural,
+              =0 {No items}
+              =1 {One item}
+              other {{{ count }} items}
+            }" xid="1118798863327598053"/> </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">63,69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6358580996267558411" datatype="html">
+        <source>{VAR_PLURAL, plural, =0 {No items} =1 {One item} other {<x id="INTERPOLATION"/> items}}</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">63,66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="variablesHeader" datatype="html">
+        <source>Text with Variables</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">79,81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="greetingWithName" datatype="html">
+        <source>Hello, <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ currentLocale }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> user!</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">82,83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="messageWithCount" datatype="html">
+        <source>You have <x id="INTERPOLATION" equiv-text="{{ count }}"/> unread messages.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">83,84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="attributesHeader" datatype="html">
+        <source>Attributes Translation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">94,96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="submitButtonTitle" datatype="html">
+        <source>Click to submit the form</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">100,101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="submitButton" datatype="html">
+        <source>Submit</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">101,102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="searchPlaceholder" datatype="html">
+        <source>Search...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">107,109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="selectHeader" datatype="html">
+        <source>Select/ICU Messages</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">118,120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="genderMessage" datatype="html">
+        <source> <x id="ICU" equiv-text="{currentLocale, select,
+              en {English locale selected}
+              es {Spanish locale selected}
+              fr {French locale selected}
+              other {Unknown locale}
+            }" xid="830449682838703276"/> </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">122,129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="830449682838703276" datatype="html">
+        <source>{VAR_SELECT, select, en {English locale selected} es {Spanish locale selected} fr {French locale selected} other {Unknown locale}}</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">122,125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="instructionsHeader" datatype="html">
+        <source>How to Use i18n in This Project:</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">138,140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="instruction1" datatype="html">
+        <source>Extract translations: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run extract-i18n<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">140,141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="instruction2" datatype="html">
+        <source>Translate the generated XLIFF files in <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>src/locale/<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">141,142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="instruction3" datatype="html">
+        <source>Build for specific locale: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run build -- --localize<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">142,143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="instruction4" datatype="html">
+        <source>Serve with SSR: <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:en<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/> or <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/>npm run serve:es<x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/i18n-example/i18n-example.html</context>
+          <context context-type="linenumber">143,144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="localeSwitcherTitle" datatype="html">
+        <source>Change language</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/locale-switcher/locale-switcher.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="currentLanguage" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="{{ getCurrentLocaleName() }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/locale-switcher/locale-switcher.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

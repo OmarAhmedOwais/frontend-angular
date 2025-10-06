@@ -1,0 +1,148 @@
+<div class="container py-5">
+  <div class="row">
+    <div class="col-12">
+      <h1 i18n="@@pageTitle">Internationalization Example</h1>
+      <p class="text-muted">Current Locale: <strong>{{ currentLocale }}</strong></p>
+      <hr>
+    </div>
+  </div>
+
+  <!-- Simple Text Translation -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@simpleTextHeader">Simple Text Translation</h2>
+        </div>
+        <div class="card-body">
+          <p i18n="@@welcomeMessage">Welcome to our application!</p>
+          <p i18n="@@descriptionText">This is a simple example demonstrating Angular i18n capabilities with SSR support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Date and Number Formatting -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@formattingHeader">Date and Number Formatting</h2>
+        </div>
+        <div class="card-body">
+          <div class="mb-3">
+            <strong i18n="@@dateLabel">Current Date:</strong>
+            <span class="ms-2">{{ currentDate | date:'fullDate' }}</span>
+          </div>
+          <div class="mb-3">
+            <strong i18n="@@timeLabel">Current Time:</strong>
+            <span class="ms-2">{{ currentDate | date:'mediumTime' }}</span>
+          </div>
+          <div class="mb-3">
+            <strong i18n="@@priceLabel">Price:</strong>
+            <span class="ms-2">{{ price | currency }}</span>
+          </div>
+          <div class="mb-3">
+            <strong i18n="@@percentLabel">Percentage:</strong>
+            <span class="ms-2">{{ 0.75 | percent }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Plural Translation -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@pluralHeader">Plural Translation</h2>
+        </div>
+        <div class="card-body">
+          <p i18n="@@itemsCount">
+            {count, plural,
+              =0 {No items}
+              =1 {One item}
+              other {{{ count }} items}
+            }
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text with Variables -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@variablesHeader">Text with Variables</h2>
+        </div>
+        <div class="card-body">
+          <p i18n="@@greetingWithName">Hello, <strong>{{ currentLocale }}</strong> user!</p>
+          <p i18n="@@messageWithCount">You have {{ count }} unread messages.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Attributes Translation -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@attributesHeader">Attributes Translation</h2>
+        </div>
+        <div class="card-body">
+          <button 
+            class="btn btn-primary me-2" 
+            i18n-title="@@submitButtonTitle" 
+            title="Click to submit the form">
+            <span i18n="@@submitButton">Submit</span>
+          </button>
+          <input 
+            type="text" 
+            class="form-control d-inline-block w-auto" 
+            i18n-placeholder="@@searchPlaceholder" 
+            placeholder="Search...">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Select/ICU Messages -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="h5" i18n="@@selectHeader">Select/ICU Messages</h2>
+        </div>
+        <div class="card-body">
+          <p i18n="@@genderMessage">
+            {currentLocale, select,
+              en {English locale selected}
+              es {Spanish locale selected}
+              fr {French locale selected}
+              other {Unknown locale}
+            }
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Instructions -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <div class="alert alert-info">
+        <h3 class="h6" i18n="@@instructionsHeader">How to Use i18n in This Project:</h3>
+        <ol>
+          <li i18n="@@instruction1">Extract translations: <code>npm run extract-i18n</code></li>
+          <li i18n="@@instruction2">Translate the generated XLIFF files in <code>src/locale/</code></li>
+          <li i18n="@@instruction3">Build for specific locale: <code>npm run build -- --localize</code></li>
+          <li i18n="@@instruction4">Serve with SSR: <code>npm run serve:en</code> or <code>npm run serve:es</code></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
